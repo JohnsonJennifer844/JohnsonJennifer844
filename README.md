@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hello there, I'm JohnsonJennifer844
 
-<!--
-**JohnsonJennifer844/JohnsonJennifer844** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · SQL & PostgreSQL
 
-Here are some ideas to get you started:
+> Morning. Platform engineer, C & Linux enjoyer. Big on fountain pens. Writes PHP. 🔧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Into hot sauce
+- Always up for a good book recommendation
+
+### On my radar
+
+- debugging
+- CSS
+- Python
+
+### What I'm up to
+
+- 🧪 Exploring developer tooling
+- 📚 Learning R and Haskell
+- 🔨 Building a weekend experiment
